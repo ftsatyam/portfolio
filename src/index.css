@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink-950 text-ink-100 font-body antialiased;
+  }
+  ::selection {
+    @apply bg-accent-500/30 text-accent-100;
+  }
+}
+
+@layer components {
+  .section-pad {
+    @apply px-6 sm:px-10 lg:px-16 max-w-6xl mx-auto;
+  }
+  .card {
+    @apply rounded-2xl border border-ink-800 bg-ink-900/60 transition-colors duration-300;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-ink-700 bg-ink-900 px-3 py-1 font-mono text-xs text-ink-300;
+  }
+}
+
+/* Thin custom scrollbar for a polished dark UI */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0c0d14;
+}
+::-webkit-scrollbar-thumb {
+  background: #2c2e3a;
+  border-radius: 8px;
+  border: 2px solid #0c0d14;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #434656;
+}
